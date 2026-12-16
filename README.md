@@ -1,0 +1,1 @@
+# AI-Produkuj-ca-Sztuk-i-rzeczy-Vintych-bocho-i-PRL-z-roku-3000-i-5000
